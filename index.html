@@ -18,255 +18,311 @@
 
 :root {
 
-  --bg: #080d18;
+  --bg:#080d18;
 
-  --panel: #111a2b;
+  --panel:#111a2b;
 
-  --panel2: #172238;
+  --panel2:#172238;
 
-  --line: #263650;
+  --line:#263650;
 
-  --text: #f4f7ff;
+  --text:#f4f7ff;
 
-  --muted: #9aa9c0;
+  --muted:#9aa9c0;
 
-  --blue: #62a5ff;
+  --blue:#62a5ff;
 
-  --cyan: #59e0dc;
+  --cyan:#59e0dc;
 
 }
 
-* { box-sizing: border-box; }
+* { box-sizing:border-box; }
 
 body {
 
-  margin: 0;
+  margin:0;
 
-  background: var(--bg);
+  background:var(--bg);
 
-  color: var(--text);
+  color:var(--text);
 
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",
 
-    "Noto Sans JP", sans-serif;
+    "Noto Sans JP",sans-serif;
 
 }
 
-a { color: inherit; text-decoration: none; }
+a { color:inherit; text-decoration:none; }
 
 header {
 
-  height: 72px;
+  min-height:72px;
 
-  display: flex;
+  display:flex;
 
-  align-items: center;
+  align-items:center;
 
-  justify-content: space-between;
+  justify-content:space-between;
 
-  padding: 0 7%;
+  padding:12px 7%;
 
-  border-bottom: 1px solid var(--line);
+  border-bottom:1px solid var(--line);
 
-  background: rgba(8,13,24,.94);
+  background:rgba(8,13,24,.96);
+
+  position:sticky;
+
+  top:0;
+
+  z-index:10;
 
 }
 
 .logo {
 
-  font-size: 25px;
+  font-size:25px;
 
-  font-weight: 900;
+  font-weight:900;
 
-  letter-spacing: 2px;
+  letter-spacing:2px;
 
 }
 
-.logo span { color: var(--blue); }
+.logo span { color:var(--blue); }
+
+.header-right {
+
+  display:flex;
+
+  align-items:center;
+
+  gap:14px;
+
+}
 
 .header-label {
 
-  color: var(--muted);
+  color:var(--muted);
 
-  font-size: 13px;
+  font-size:13px;
+
+}
+
+.language-switch {
+
+  display:flex;
+
+  background:var(--panel);
+
+  border:1px solid var(--line);
+
+  border-radius:9px;
+
+  padding:4px;
+
+  gap:3px;
+
+}
+
+.language-switch button {
+
+  border:0;
+
+  background:transparent;
+
+  color:var(--muted);
+
+  padding:8px 11px;
+
+  border-radius:6px;
+
+  font-size:12px;
+
+  font-weight:800;
+
+  cursor:pointer;
+
+}
+
+.language-switch button.active {
+
+  background:var(--blue);
+
+  color:#07101e;
 
 }
 
 main {
 
-  width: min(1100px, 88%);
+  width:min(1100px,88%);
 
-  margin: auto;
+  margin:auto;
 
 }
 
 .hero {
 
-  padding: 95px 0 75px;
+  padding:95px 0 75px;
 
 }
 
 .eyebrow {
 
-  color: var(--cyan);
+  color:var(--cyan);
 
-  font-size: 12px;
+  font-size:12px;
 
-  font-weight: 800;
+  font-weight:800;
 
-  letter-spacing: 3px;
+  letter-spacing:3px;
 
 }
 
 .hero h1 {
 
-  font-size: clamp(42px, 8vw, 76px);
+  font-size:clamp(42px,8vw,76px);
 
-  line-height: 1.08;
+  line-height:1.08;
 
-  margin: 18px 0;
+  margin:18px 0;
 
-  letter-spacing: -2px;
-
-}
-
-.hero h1 span {
-
-  color: var(--blue);
+  letter-spacing:-2px;
 
 }
+
+.hero h1 span { color:var(--blue); }
 
 .hero p {
 
-  color: var(--muted);
+  color:var(--muted);
 
-  line-height: 1.9;
+  line-height:1.9;
 
-  font-size: 15px;
+  font-size:15px;
 
 }
 
 .hero-button {
 
-  display: inline-block;
+  display:inline-block;
 
-  margin-top: 22px;
+  margin-top:22px;
 
-  padding: 14px 24px;
+  padding:14px 24px;
 
-  background: var(--blue);
+  background:var(--blue);
 
-  color: #07101e;
+  color:#07101e;
 
-  border-radius: 10px;
+  border-radius:10px;
 
-  font-weight: 800;
+  font-weight:800;
 
 }
 
 .section-heading {
 
-  display: flex;
+  display:flex;
 
-  justify-content: space-between;
+  justify-content:space-between;
 
-  align-items: center;
+  align-items:center;
 
-  margin-bottom: 22px;
+  margin-bottom:22px;
 
 }
 
 .section-heading h2 {
 
-  font-size: 25px;
+  font-size:25px;
 
-  margin: 0;
+  margin:0;
 
 }
 
 .section-heading p {
 
-  color: var(--muted);
+  color:var(--muted);
 
-  font-size: 13px;
+  font-size:13px;
 
 }
 
 .search {
 
-  width: 100%;
+  width:100%;
 
-  padding: 15px 17px;
+  padding:15px 17px;
 
-  background: var(--panel);
+  background:var(--panel);
 
-  border: 1px solid var(--line);
+  border:1px solid var(--line);
 
-  border-radius: 11px;
+  border-radius:11px;
 
-  color: white;
+  color:white;
 
-  font-size: 15px;
+  font-size:15px;
 
-  outline: none;
+  outline:none;
 
-  margin-bottom: 22px;
+  margin-bottom:22px;
 
 }
 
-.search:focus { border-color: var(--blue); }
+.search:focus { border-color:var(--blue); }
 
 .games {
 
-  display: grid;
+  display:grid;
 
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
 
-  gap: 20px;
+  gap:20px;
 
 }
 
 .game-card {
 
-  background: var(--panel);
+  background:var(--panel);
 
-  border: 1px solid var(--line);
+  border:1px solid var(--line);
 
-  border-radius: 17px;
+  border-radius:17px;
 
-  overflow: hidden;
+  overflow:hidden;
 
-  transition: .2s;
+  transition:.2s;
 
 }
 
 .game-card:hover {
 
-  transform: translateY(-4px);
+  transform:translateY(-4px);
 
-  border-color: var(--blue);
+  border-color:var(--blue);
 
 }
 
 .game-art {
 
-  height: 165px;
+  height:165px;
 
   background:
 
-    radial-gradient(circle at 50% 50%, #244e80 0%, transparent 48%),
+    radial-gradient(circle at 50% 50%,#244e80 0%,transparent 48%),
 
-    linear-gradient(135deg, #101d35, #0b1220);
+    linear-gradient(135deg,#101d35,#0b1220);
 
-  display: flex;
+  display:flex;
 
-  justify-content: center;
+  justify-content:center;
 
-  align-items: center;
+  align-items:center;
 
-  position: relative;
+  position:relative;
 
-  overflow: hidden;
+  overflow:hidden;
 
 }
 
@@ -274,177 +330,193 @@ main {
 
 .game-art::after {
 
-  content: "";
+  content:"";
 
-  position: absolute;
+  position:absolute;
 
-  width: 130px;
+  width:130px;
 
-  height: 130px;
+  height:130px;
 
-  border: 1px solid rgba(100,170,255,.2);
+  border:1px solid rgba(100,170,255,.2);
 
-  transform: rotate(45deg);
+  transform:rotate(45deg);
 
 }
 
 .game-art::after {
 
-  width: 85px;
+  width:85px;
 
-  height: 85px;
+  height:85px;
 
 }
 
 .game-symbol {
 
-  z-index: 1;
+  z-index:1;
 
-  font-size: 55px;
+  font-size:55px;
 
-  font-weight: 900;
+  font-weight:900;
 
-  color: #8cc5ff;
+  color:#8cc5ff;
 
-  text-shadow: 0 0 30px #398cff;
+  text-shadow:0 0 30px #398cff;
 
 }
 
-.game-info { padding: 20px; }
+.game-info { padding:20px; }
 
 .game-tag {
 
-  display: inline-block;
+  display:inline-block;
 
-  color: var(--cyan);
+  color:var(--cyan);
 
-  background: rgba(89,224,220,.1);
+  background:rgba(89,224,220,.1);
 
-  padding: 5px 9px;
+  padding:5px 9px;
 
-  border-radius: 6px;
+  border-radius:6px;
 
-  font-size: 11px;
+  font-size:11px;
 
-  font-weight: 800;
+  font-weight:800;
 
 }
 
 .game-info h3 {
 
-  margin: 13px 0 8px;
+  margin:13px 0 8px;
 
-  font-size: 20px;
+  font-size:20px;
 
 }
 
 .game-info p {
 
-  color: var(--muted);
+  color:var(--muted);
 
-  font-size: 13px;
+  font-size:13px;
 
-  line-height: 1.7;
+  line-height:1.7;
 
-  min-height: 44px;
+  min-height:44px;
 
 }
 
 .play-button {
 
-  display: block;
+  display:block;
 
-  text-align: center;
+  text-align:center;
 
-  background: var(--panel2);
+  background:var(--panel2);
 
-  border: 1px solid var(--line);
+  border:1px solid var(--line);
 
-  padding: 12px;
+  padding:12px;
 
-  border-radius: 9px;
+  border-radius:9px;
 
-  margin-top: 17px;
+  margin-top:17px;
 
-  font-size: 13px;
+  font-size:13px;
 
-  font-weight: 800;
+  font-weight:800;
 
 }
 
 .game-card:hover .play-button {
 
-  background: var(--blue);
+  background:var(--blue);
 
-  color: #07101e;
+  color:#07101e;
 
 }
 
 .empty {
 
-  display: none;
+  display:none;
 
-  color: var(--muted);
+  color:var(--muted);
 
-  text-align: center;
+  text-align:center;
 
-  padding: 40px;
+  padding:40px;
 
 }
 
 .notice {
 
-  margin: 55px 0 75px;
+  margin:55px 0 75px;
 
-  padding: 25px;
+  padding:25px;
 
-  background: var(--panel);
+  background:var(--panel);
 
-  border: 1px solid var(--line);
+  border:1px solid var(--line);
 
-  border-radius: 14px;
+  border-radius:14px;
 
 }
 
-.notice h3 { margin-top: 0; }
+.notice h3 { margin-top:0; }
 
 .notice p {
 
-  color: var(--muted);
+  color:var(--muted);
 
-  line-height: 1.8;
+  line-height:1.8;
 
-  font-size: 13px;
+  font-size:13px;
 
 }
 
 footer {
 
-  border-top: 1px solid var(--line);
+  border-top:1px solid var(--line);
 
-  padding: 28px 6%;
+  padding:28px 6%;
 
-  text-align: center;
+  text-align:center;
 
-  color: var(--muted);
+  color:var(--muted);
 
-  font-size: 12px;
+  font-size:12px;
 
 }
 
 @media(max-width:600px) {
 
-  header { padding: 0 6%; height: 64px; }
+  header {
 
-  .logo { font-size: 22px; }
+    padding:12px 6%;
 
-  main { width: 88%; }
+    min-height:64px;
 
-  .hero { padding: 70px 0 55px; }
+  }
 
-  .hero h1 { font-size: 47px; }
+  .logo { font-size:22px; }
 
-  .section-heading h2 { font-size: 22px; }
+  .header-label { display:none; }
+
+  .header-right { gap:8px; }
+
+  .language-switch button {
+
+    padding:8px 9px;
+
+  }
+
+  main { width:88%; }
+
+  .hero { padding:70px 0 55px; }
+
+  .hero h1 { font-size:47px; }
+
+  .section-heading h2 { font-size:22px; }
 
 }
 
@@ -458,7 +530,19 @@ footer {
 
   <a class="logo" href="./">DOT<span>LAB</span></a>
 
-  <div class="header-label">GAMES & TOOLS</div>
+  <div class="header-right">
+
+    <div class="header-label">GAMES & TOOLS</div>
+
+    <div class="language-switch">
+
+      <button id="jaButton" class="active" type="button">日本語</button>
+
+      <button id="enButton" type="button">EN</button>
+
+    </div>
+
+  </div>
 
 </header>
 
@@ -468,9 +552,17 @@ footer {
 
     <div class="eyebrow">WELCOME TO DOTLAB</div>
 
-    <h1>PLAY.<br><span>CREATE.</span><br>EXPLORE.</h1>
+    <h1>
 
-    <p>
+      PLAY.<br>
+
+      <span>CREATE.</span><br>
+
+      EXPLORE.
+
+    </h1>
+
+    <p id="heroDescription">
 
       さまざまなゲームやツールを楽しめる場所。<br>
 
@@ -478,7 +570,11 @@ footer {
 
     </p>
 
-    <a class="hero-button" href="#games">ゲームを探す ↓</a>
+    <a class="hero-button" href="#games" id="heroButton">
+
+      ゲームを探す ↓
+
+    </a>
 
   </section>
 
@@ -486,7 +582,7 @@ footer {
 
     <div class="section-heading">
 
-      <h2>ゲーム一覧</h2>
+      <h2 id="gamesTitle">ゲーム一覧</h2>
 
       <p>GAMES</p>
 
@@ -508,9 +604,27 @@ footer {
 
     <div class="games" id="gameList">
 
-      <article class="game-card" data-name="reflex four 反射神経">
+      <article
 
-        <a href="https://kimikowaiyo.github.io/index/reflex-four.html">
+        class="game-card"
+
+        data-name-ja="reflex four 反射神経"
+
+        data-name-en="reflex four reaction"
+
+      >
+
+        <a
+
+          href="https://kimikowaiyo.github.io/index/reflex-four.html"
+
+          target="_blank"
+
+          rel="noopener noreferrer"
+
+          aria-label="REFLEX FOURを新しいタブで開く"
+
+        >
 
           <div class="game-art">
 
@@ -526,7 +640,15 @@ footer {
 
           <h3>REFLEX FOUR</h3>
 
-          <p>
+          <p
+
+            data-ja="4つのレーンを移動して障害物を回避。あなたの反射神経に挑戦しよう。"
+
+            data-en="Move across four lanes and dodge obstacles. Test your reflexes!"
+
+            class="game-description"
+
+          >
 
             4つのレーンを移動して障害物を回避。
 
@@ -534,11 +656,23 @@ footer {
 
           </p>
 
-          <a class="play-button"
+          <a
 
-             href="https://kimikowaiyo.github.io/index/reflex-four.html">
+            class="play-button"
 
-            PLAY GAME →
+            href="https://kimikowaiyo.github.io/index/reflex-four.html"
+
+            target="_blank"
+
+            rel="noopener noreferrer"
+
+            data-ja="ゲームをプレイ →"
+
+            data-en="PLAY GAME →"
+
+          >
+
+            ゲームをプレイ →
 
           </a>
 
@@ -558,9 +692,17 @@ footer {
 
   <section class="notice">
 
-    <h3>MORE GAMES COMING SOON</h3>
+    <h3 id="noticeTitle">MORE GAMES COMING SOON</h3>
 
-    <p>
+    <p
+
+      id="noticeText"
+
+      data-ja="DOTLABでは、これからさまざまなゲームを追加していきます。新しいゲームをお楽しみに！"
+
+      data-en="We will add more games to DOTLAB. Stay tuned for new games!"
+
+    >
 
       DOTLABでは、これからさまざまなゲームを追加していきます。
 
@@ -586,7 +728,105 @@ const cards = [...document.querySelectorAll(".game-card")];
 
 const empty = document.getElementById("empty");
 
-search.addEventListener("input", () => {
+const jaButton = document.getElementById("jaButton");
+
+const enButton = document.getElementById("enButton");
+
+let currentLanguage = "ja";
+
+const translations = {
+
+  ja: {
+
+    description:
+
+      "さまざまなゲームやツールを楽しめる場所。<br>ここから、新しい遊びを見つけよう。",
+
+    heroButton: "ゲームを探す ↓",
+
+    gamesTitle: "ゲーム一覧",
+
+    search: "ゲーム名を検索...",
+
+    empty: "該当するゲームが見つかりませんでした。",
+
+    noticeTitle: "MORE GAMES COMING SOON",
+
+    documentTitle: "DOTLAB - Games & Tools"
+
+  },
+
+  en: {
+
+    description:
+
+      "A place to enjoy games and tools.<br>Discover something new to play.",
+
+    heroButton: "EXPLORE GAMES ↓",
+
+    gamesTitle: "GAME LIBRARY",
+
+    search: "Search games...",
+
+    empty: "No games found.",
+
+    noticeTitle: "MORE GAMES COMING SOON",
+
+    documentTitle: "DOTLAB - Games & Tools"
+
+  }
+
+};
+
+function setLanguage(language) {
+
+  currentLanguage = language;
+
+  const t = translations[language];
+
+  document.documentElement.lang = language;
+
+  document.getElementById("heroDescription").innerHTML =
+
+    t.description;
+
+  document.getElementById("heroButton").textContent =
+
+    t.heroButton;
+
+  document.getElementById("gamesTitle").textContent =
+
+    t.gamesTitle;
+
+  search.placeholder = t.search;
+
+  search.setAttribute("aria-label", t.search);
+
+  empty.textContent = t.empty;
+
+  document.getElementById("noticeTitle").textContent =
+
+    t.noticeTitle;
+
+  document.title = t.documentTitle;
+
+  document.querySelectorAll("[data-ja][data-en]").forEach(element => {
+
+    element.textContent = element.dataset[language];
+
+  });
+
+  jaButton.classList.toggle("active", language === "ja");
+
+  enButton.classList.toggle("active", language === "en");
+
+  localStorage.setItem("dotlab-language", language);
+
+  updateSearch();
+
+}
+
+function updateSearch() {
 
   const word = search.value.trim().toLowerCase();
 
@@ -594,7 +834,11 @@ search.addEventListener("input", () => {
 
   cards.forEach(card => {
 
-    const name = card.dataset.name.toLowerCase();
+    const name = card.dataset[
+
+      currentLanguage === "ja" ? "nameJa" : "nameEn"
+
+    ].toLowerCase();
 
     const show = name.includes(word);
 
@@ -606,7 +850,25 @@ search.addEventListener("input", () => {
 
   empty.style.display = visible === 0 ? "block" : "none";
 
+}
+
+jaButton.addEventListener("click", () => {
+
+  setLanguage("ja");
+
 });
+
+enButton.addEventListener("click", () => {
+
+  setLanguage("en");
+
+});
+
+search.addEventListener("input", updateSearch);
+
+const savedLanguage = localStorage.getItem("dotlab-language");
+
+setLanguage(savedLanguage === "en" ? "en" : "ja");
 
 </script>
 
